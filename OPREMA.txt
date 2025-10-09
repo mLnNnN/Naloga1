@@ -1,0 +1,61 @@
+Računalniška in pisarniška oprema
+
+Namizni računalniki in prenosniki za razvoj programske opreme
+
+Monitorji
+
+Tipkovnice, miške, slušalke, stoli
+
+Strežnik za shranjevanje podatkov in testiranje aplikacij.
+
+Tiskalniki in skener
+
+Telefoni za testiranje mobilnih aplikacij
+
+ 2. Tehnična oprema
+
+Orodja za montažo in testiranje elektronskih naprav (spajkalniki, merilni instrumenti, multimetri)
+
+3D-tiskalnik za izdelavo prototipov 
+
+Delovne mize z antistatično zaščito
+
+Skladiščni regali in varnostne omarice za komponente
+
+Napajalniki, kabli, testerji vezij
+
+3. Programska oprema
+
+Razvojna orodja npr. Visual Studio, Xcode, Android Studio,....
+
+Programska orodja za načrtovanje elektronskih vezij (npr. AutoCAD, Altium Designer)
+
+Sistemi za upravljanje različic kode (GitHub, GitLab)
+
+Operacijski sistemi (Windows, macOS, Linux)
+
+Antivirusi in varnostna orodja
+
+Upravljaška programska oprema za strežnike
+
+ 4. Pisarniška oprema in pohištvo
+
+Mize, stoli in omare za strežnike
+
+Konferenčna miza in stoli za sestanke
+
+Telefon, usmerjevalnik in mrežna oprema
+
+Klimatska naprava in prezračevalni sistem
+
+Naprave za varnost (kamere, alarm, gasilni aparati)
+
+ 5. Splošna oprema in logistika
+
+Službeno vozilo (za dostavo ali montažo pri strankah)
+
+Embalažni material za izdelke
+
+Računalniška mreža (LAN, WLAN)
+
+Generator ali UPS za neprekinjeno napajanje
